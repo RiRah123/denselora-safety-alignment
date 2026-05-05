@@ -90,6 +90,7 @@ DenseLoRA avoids this by constraining updates to a smaller subspace, which acts 
 │
 ├── test_output/
 ├── README.md
+```
 
 ## Setup
 
